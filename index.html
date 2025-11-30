@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Johann Primera - Full Stack Developer & Graphic Designer. Diseño interfaces que enamoran. Codifico productos que funcionan.">
+    <meta name="author" content="Johann Primera">
+    <title>Johann Primera | Full Stack Developer & Graphic Designer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="navbar-brand">JP</a>
+            <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+            <ul class="navbar-nav" id="navbar-nav">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content fade-in">
+                    <p class="hero-subtitle">Full Stack Developer & Graphic Designer</p>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Diseño interfaces que enamoran.</span><br>
+                        Codifico productos que funcionan.
+                    </h1>
+                    <p class="hero-description">
+                        De Figma a producción: creo experiencias digitales completas donde el código elegante se encuentra
+                        con el diseño excepcional.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">Ver mi trabajo</a>
+                        <a href="#contact" class="btn btn-secondary">Hablemos de tu proyecto</a>
+                    </div>
+                </div>
+                <div class="hero-3d-object fade-in">
+                    <img src="images/Soft Body 3.png" alt="3D Object" class="object-3d">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <h2>Sobre mí</h2>
+                    <p>
+                        Soy desarrollador Full Stack y diseñador gráfico, una combinación que no es casualidad sino
+                        estrategia. Mi ojo de diseñador me permite escribir código más intuitivo: entiendo que cada
+                        componente debe ser accesible, que la arquitectura debe ser tan clara como un sistema de diseño
+                        bien estructurado.
+                    </p>
+                    <p>
+                        Mi experiencia en programación, a su vez, perfecciona mis diseños: sé qué es técnicamente
+                        viable, optimizo desde el primer wireframe y pienso en responsive desde el sketch inicial. No
+                        salto entre disciplinas; las unifico.
+                    </p>
+                    <p>
+                        El resultado son productos digitales donde la UX brillante no sacrifica performance, y el código
+                        elegante no sacrifica belleza.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">6+</div>
+                        <div class="stat-label">Proyectos Completados</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Especialidades Unificadas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Diseño a Código</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Pasión por el detalle</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-subtitle">Portafolio</p>
+                <h2>Casos de Estudio</h2>
+                <p>Proyectos donde diseño y código convergen en productos digitales excepcionales</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Clothing Store -->
+                <article class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="images/clothing-store.jpg" alt="Clothing Store - E-commerce" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3 class="project-title">Clothing Store</h3>
+                                <p class="project-subtitle">E-commerce con Identidad Visual Propia</p>
+                                <div class="project-tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">Figma</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/JohannPrimera/Clothing-Store" target="_blank" rel="noopener" class="project-link">
+                                        GitHub →
+                                    </a>
+                                    <a href="https://johannprimera.github.io/Clothing-Store/" target="_blank" rel="noopener" class="project-link">
+                                        Demo →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Cotizador -->
+                <article class="project-card fade-in project-card-reverse">
+                    <div class="project-image">
+                        <img src="images/cotizador.jpg" alt="Cotizador Inteligente" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3 class="project-title">Cotizador Inteligente</h3>
+                                <p class="project-subtitle">Herramienta Web para Cotizaciones Automatizadas</p>
+                                <div class="project-tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">UX/UI</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/JohannPrimera/Cotizador" target="_blank" rel="noopener" class="project-link">
+                                        GitHub →
+                                    </a>
+                                    <a href="https://johannprimera.github.io/Cotizador/" target="_blank" rel="noopener" class="project-link">
+                                        Demo →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-content fade-in">
+                <h2 class="contact-title">
+                    <span class="gradient-text">¿Tienes un proyecto en mente?</span>
+                </h2>
+                <p class="contact-description">
+                    Transformemos tu idea en un producto digital excepcional. Ya sea que necesites desarrollo, diseño, o
+                    ambos, estoy aquí para ayudarte a crear algo extraordinario.
+                </p>
+                <div class="contact-cta">
+                    <a href="mailto:johannprimera@outlook.com" class="btn btn-primary">Hablemos de tu proyecto</a>
+                    <a href="https://github.com/JohannPrimera" target="_blank" rel="noopener"
+                        class="btn btn-secondary">Ver más en GitHub</a>
+                    <a href="https://www.behance.net/johannprimera" target="_blank" rel="noopener"
+                        class="btn btn-secondary">Ver diseños en Behance</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">Diseñado y desarrollado por Johann Primera</p>
+                <div class="social-links">
+                    <a href="https://github.com/JohannPrimera" target="_blank" rel="noopener" class="social-link"
+                        aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.behance.net/johannprimera" target="_blank" rel="noopener" class="social-link"
+                        aria-label="Behance">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/johannprimera" target="_blank" rel="noopener" class="social-link"
+                        aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
