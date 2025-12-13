@@ -275,6 +275,13 @@ code {
   font-weight: 500;
   position: relative;
   transition: color var(--transition-fast);
+  border-radius: var(--radius-sm);
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+}
+
+.navbar-nav a:focus-visible {
+  outline-color: var(--color-accent-purple);
 }
 
 .navbar-nav a::after {
@@ -500,6 +507,12 @@ code {
   text-decoration: none;
   position: relative;
   overflow: hidden;
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+}
+
+.btn:focus-visible {
+  outline-color: var(--color-accent-purple);
 }
 
 .btn-primary {
@@ -805,6 +818,13 @@ code {
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: var(--radius-sm);
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+}
+
+.social-link:focus-visible {
+  outline-color: var(--color-accent-purple);
 }
 
 .social-link:hover {
