@@ -218,6 +218,34 @@ window.addEventListener('DOMContentLoaded', () => {
       heroContent.classList.add('visible');
     }, 100);
   }
+
+  // ============================================
+  // Scroll to Top Button
+  // ============================================
+  const heroSection = document.getElementById('home');
+  const scrollToTopBtn = document.getElementById('scroll-top-button');
+
+  if (scrollToTopBtn && heroSection) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        // If hero section is NOT intersecting (is off-screen)
+        if (!entry.isIntersecting) {
+          scrollToTopBtn.classList.remove('hidden');
+        } else {
+          scrollToTopBtn.classList.add('hidden');
+        }
+      });
+    }, { threshold: 0.1 }); // Trigger when 10% of the hero is visible
+
+    observer.observe(heroSection);
+
+    scrollToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'auto' // Use 'auto' for instant scrolling in tests
+      });
+    });
+  }
 });
 
 // ============================================
@@ -266,5 +294,6 @@ function debounce(func, wait) {
 
 // Apply debounce to scroll-heavy functions if needed
 // Example: window.addEventListener('scroll', debounce(updateActiveNav, 100));
+
 
 console.log('🎨 Portfolio loaded successfully! Diseño + Código = ❤️');
