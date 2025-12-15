@@ -736,6 +736,16 @@ code {
   transform: translateY(-2px);
 }
 
+.external-link-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: var(--space-xs);
+  vertical-align: middle;
+  stroke: currentColor;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
 /* ============================================
    Contact Section
    ============================================ */
