@@ -229,6 +229,18 @@ code {
   transform: translateY(0);
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
 /* ============================================
    Navigation
    ============================================ */
@@ -526,6 +538,10 @@ code {
   transform: translateY(-2px);
 }
 
+.btn:hover .external-link-icon {
+    transform: translate(2px, -2px);
+}
+
 /* ============================================
    About Section
    ============================================ */
@@ -734,6 +750,16 @@ code {
   background: rgba(139, 92, 246, 0.3);
   border-color: var(--color-accent-purple);
   transform: translateY(-2px);
+}
+
+.external-link-icon {
+  margin-left: 0.25rem;
+  vertical-align: middle;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
 }
 
 /* ============================================
