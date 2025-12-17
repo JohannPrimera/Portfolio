@@ -229,6 +229,30 @@ code {
   transform: translateY(0);
 }
 
+/* Accessibility utility */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.external-link-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.25em;
+  transition: transform var(--transition-fast);
+}
+
+a:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
+
 /* ============================================
    Navigation
    ============================================ */
