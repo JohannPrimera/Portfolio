@@ -1,0 +1,3 @@
+## 2024-07-23 - Use Universally Recognized Icons Over Ambiguous Text
+**Learning:** Replacing ambiguous text indicators (like '→') on external links (`target='_blank'`) with a universally recognized external link icon significantly improves clarity and user confidence. It removes guesswork for sighted users and, when paired with screen-reader-only text, enhances the experience for users of assistive technologies.
+**Action:** In future tasks, I will actively look for opportunities to replace ambiguous text-based indicators with standard, universally understood icons, especially for common actions like external links, downloads, or expandable sections. I'll also ensure these icons are paired with appropriate accessible text.
