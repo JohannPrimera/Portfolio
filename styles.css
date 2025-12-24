@@ -229,6 +229,18 @@ code {
   transform: translateY(0);
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* ============================================
    Navigation
    ============================================ */
@@ -734,6 +746,13 @@ code {
   background: rgba(139, 92, 246, 0.3);
   border-color: var(--color-accent-purple);
   transform: translateY(-2px);
+}
+
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  margin-left: 0.25em;
+  vertical-align: middle;
 }
 
 /* ============================================
