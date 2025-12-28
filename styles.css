@@ -186,6 +186,17 @@ code {
 /* ============================================
    Utility Classes
    ============================================ */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
@@ -734,6 +745,19 @@ code {
   background: rgba(139, 92, 246, 0.3);
   border-color: var(--color-accent-purple);
   transform: translateY(-2px);
+}
+
+.external-link-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.25em;
+  vertical-align: middle;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
 }
 
 /* ============================================
