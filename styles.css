@@ -736,6 +736,12 @@ code {
   transform: translateY(-2px);
 }
 
+.external-link-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.25rem;
+}
+
 /* ============================================
    Contact Section
    ============================================ */
