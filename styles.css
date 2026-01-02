@@ -736,6 +736,12 @@ code {
   transform: translateY(-2px);
 }
 
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  stroke-width: 2.5;
+}
+
 /* ============================================
    Contact Section
    ============================================ */
