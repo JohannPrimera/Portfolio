@@ -1,0 +1,5 @@
+## 2024-07-25 - Improving External Link Clarity and Accessibility
+
+**Learning:** Replacing ambiguous text indicators (like '→') on external links (`target='_blank'`) with a universally recognized external link icon significantly improves visual clarity for all users. Combining this with a descriptive `aria-label` that specifies the destination and the new-tab behavior (e.g., "View project on GitHub (opens in a new tab)") is a critical accessibility enhancement for screen reader users, providing essential context that is otherwise missing.
+
+**Action:** When encountering external links marked only with simple text or ambiguous icons, I will apply this pattern: replace the icon with a standard "external link" SVG and add a comprehensive `aria-label` to ensure both visual and non-visual users understand the link's behavior.
