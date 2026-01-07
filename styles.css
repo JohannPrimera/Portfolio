@@ -962,3 +962,14 @@ code {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============================================
+   Icon Enhancements by Palette
+   ============================================ */
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: middle;
+  margin-left: var(--space-xs);
+  stroke-width: 2.5;
+}
