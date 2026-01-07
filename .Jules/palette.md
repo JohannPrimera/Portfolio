@@ -1,0 +1,3 @@
+## 2024-07-25 - Clarify External Links with Icons and ARIA Labels
+**Learning:** For external links that open in a new tab (`target="_blank"`), a simple text arrow (like "→") can be ambiguous and is not descriptive for screen reader users. A universally recognized "external link" icon provides a much clearer visual cue. Combining this with a descriptive `aria-label` on the anchor tag (e.g., "View project on GitHub (opens in a new tab)") ensures that both sighted and non-sighted users understand the link's behavior, which is a significant accessibility win.
+**Action:** In the future, when encountering external links, replace ambiguous text indicators with a dedicated external link icon and ensure a descriptive `aria-label` is present to announce the new-tab behavior.
