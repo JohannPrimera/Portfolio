@@ -1,0 +1,3 @@
+## 2024-07-25 - Inline SVGs for Theming & Accessibility
+**Learning:** Using an external `<img src=".svg">` for a simple icon prevents its color from being controlled by CSS. This is problematic for themes (e.g., dark/light mode) where the icon color needs to adapt. The initial implementation failed verification because the dark icon was invisible on a dark background.
+**Action:** For simple, decorative icons that must adapt to text color, I will inline the SVG markup directly in the HTML and set `fill="currentColor"`. This ensures the icon inherits the parent's text color, making it theme-friendly and more maintainable than managing multiple colored icon files. It also improves accessibility by keeping the icon visually consistent with its associated text.
