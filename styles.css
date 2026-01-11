@@ -736,6 +736,15 @@ code {
   transform: translateY(-2px);
 }
 
+.project-link .external-link-icon {
+  vertical-align: -0.125em; /* Better align the icon with the text */
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
+
 /* ============================================
    Contact Section
    ============================================ */
