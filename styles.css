@@ -962,3 +962,19 @@ code {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============================================
+   Icon Enhancements
+   ============================================ */
+.external-link-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.25em;
+  vertical-align: middle;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
