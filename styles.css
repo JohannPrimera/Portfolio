@@ -736,6 +736,18 @@ code {
   transform: translateY(-2px);
 }
 
+.external-link-icon {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.3em;
+  transition: transform var(--transition-fast);
+}
+
+/* Add a subtle "launch" animation on hover */
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
+
 /* ============================================
    Contact Section
    ============================================ */
