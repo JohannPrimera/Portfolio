@@ -962,3 +962,14 @@ code {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+.external-link-icon {
+  margin-left: 0.25rem;
+  vertical-align: middle;
+  transition: transform 150ms ease;
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
