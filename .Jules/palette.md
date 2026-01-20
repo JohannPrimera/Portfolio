@@ -1,0 +1,3 @@
+## 2024-08-05 - Clearer External Link UX with SVG Icons and ARIA Labels
+**Learning:** Replacing ambiguous text indicators (like '→') on external links with a standard "external link" SVG icon provides better visual affordance. Pairing this with a descriptive `aria-label` (e.g., "View on GitHub (opens in new tab)") is critical for screen reader users, making the link's behavior explicit and accessible.
+**Action:** For all future external links that open in a new tab, use this icon-plus-aria-label pattern instead of relying on text-based indicators or simple tooltips. This ensures both visual clarity and screen reader accessibility.
