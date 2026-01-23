@@ -736,6 +736,17 @@ code {
   transform: translateY(-2px);
 }
 
+.external-link-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
+}
+
 /* ============================================
    Contact Section
    ============================================ */
