@@ -718,7 +718,7 @@ code {
 .project-link {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-xs);
+  gap: 0.5rem;
   color: var(--color-text-primary);
   font-weight: 600;
   font-size: var(--font-size-sm);
@@ -961,4 +961,14 @@ code {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon {
+  transform: translate(2px, -2px);
 }
