@@ -670,7 +670,8 @@ code {
   transition: opacity var(--transition-base);
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
   opacity: 1;
 }
 
@@ -734,6 +735,22 @@ code {
   background: rgba(139, 92, 246, 0.3);
   border-color: var(--color-accent-purple);
   transform: translateY(-2px);
+}
+
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  margin-left: 0.3em;
+  display: inline-block;
+  vertical-align: middle;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon,
+.project-link:focus-visible .external-link-icon,
+.btn-secondary:hover .external-link-icon,
+.btn-secondary:focus-visible .external-link-icon {
+  transform: translate(2px, -2px);
 }
 
 /* ============================================
