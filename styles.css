@@ -183,6 +183,18 @@ code {
   backdrop-filter: blur(5px);
 }
 
+/* Accessibility: High-contrast focus visibility */
+:focus-visible {
+  outline: 2px solid var(--color-accent-purple);
+  outline-offset: 4px;
+}
+
+.btn:focus-visible,
+.project-link:focus-visible,
+.social-link:focus-visible {
+  outline-offset: 2px;
+}
+
 /* ============================================
    Utility Classes
    ============================================ */
@@ -670,7 +682,8 @@ code {
   transition: opacity var(--transition-base);
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
   opacity: 1;
 }
 
@@ -734,6 +747,20 @@ code {
   background: rgba(139, 92, 246, 0.3);
   border-color: var(--color-accent-purple);
   transform: translateY(-2px);
+}
+
+.external-link-icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  transition: transform var(--transition-fast);
+}
+
+.project-link:hover .external-link-icon,
+.project-link:focus-visible .external-link-icon,
+.btn:hover .external-link-icon,
+.btn:focus-visible .external-link-icon {
+  transform: translate(2px, -2px);
 }
 
 /* ============================================
