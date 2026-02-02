@@ -73,6 +73,32 @@
   --z-modal: 2000;
 }
 
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: var(--space-md);
+  background: var(--color-accent-purple);
+  color: white;
+  padding: var(--space-sm) var(--space-md);
+  z-index: calc(var(--z-navbar) + 100);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top var(--transition-base);
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: none;
+}
+
+/* Focus Visibility */
+:focus-visible {
+  outline: 2px solid var(--color-accent-purple);
+  outline-offset: 4px;
+}
+
 /* ============================================
    Reset & Base Styles
    ============================================ */
@@ -486,6 +512,10 @@ code {
 /* ============================================
    Buttons
    ============================================ */
+.btn:focus-visible {
+  outline-offset: 2px;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -623,7 +653,8 @@ code {
   aspect-ratio: 16 / 10;
 }
 
-.project-card:hover {
+.project-card:hover,
+.project-card:focus-within {
   transform: translateY(-8px);
   box-shadow: var(--shadow-lg), var(--shadow-glow);
 }
@@ -670,7 +701,8 @@ code {
   transition: opacity var(--transition-base);
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
   opacity: 1;
 }
 
