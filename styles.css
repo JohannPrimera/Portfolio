@@ -962,3 +962,43 @@ code {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ============================================
+   Accessibility Enhancements
+   ============================================ */
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--color-accent-purple);
+  color: white;
+  padding: var(--space-sm) var(--space-md);
+  z-index: 2000;
+  transition: top var(--transition-fast);
+  border-radius: 0 0 var(--radius-sm) 0;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: none; /* Focus ring is redundant when the link itself is the indicator */
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-purple);
+  outline-offset: 4px;
+}
+
+.btn:focus-visible {
+  outline-offset: 2px;
+}
+
+.project-card:focus-within .project-overlay {
+  opacity: 1;
+}
+
+/* Ensure project links are interactable when overlay is visible via focus-within */
+.project-card:focus-within .project-link {
+  pointer-events: auto;
+}
