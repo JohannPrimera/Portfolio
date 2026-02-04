@@ -133,21 +133,6 @@ const initTypingAnimation = () => {
 };
 
 // ============================================
-// Project Cards Hover Effect Enhancement
-// ============================================
-const projectCards = document.querySelectorAll('.project-card');
-
-projectCards.forEach(card => {
-  card.addEventListener('mouseenter', function() {
-    this.style.transform = 'translateY(-8px) scale(1.02)';
-  });
-  
-  card.addEventListener('mouseleave', function() {
-    this.style.transform = 'translateY(0) scale(1)';
-  });
-});
-
-// ============================================
 // Parallax Effect for Hero Background (Subtle) - Desactivado para evitar sobreposición
 // ============================================
 // El efecto de parallax se desactivó para evitar que el hero se sobreponga al contenido al hacer scroll
