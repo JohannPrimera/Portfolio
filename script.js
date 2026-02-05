@@ -27,6 +27,7 @@ navbarToggle.addEventListener('click', () => {
   const isOpen = navbarNav.classList.contains('active');
   navbarToggle.textContent = isOpen ? '✕' : '☰';
   navbarToggle.setAttribute('aria-expanded', isOpen);
+  navbarToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
 });
 
 // Close mobile menu when clicking on a link
@@ -36,6 +37,7 @@ navLinks.forEach(link => {
     navbarNav.classList.remove('active');
     navbarToggle.textContent = '☰';
     navbarToggle.setAttribute('aria-expanded', 'false');
+    navbarToggle.setAttribute('aria-label', 'Abrir menú de navegación');
   });
 });
 
